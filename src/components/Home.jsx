@@ -7,7 +7,7 @@ export default function Home(props) {
     return (
         <section id="home" className="home">
             <div className="home-content">
-                <h1>MICHAEL LAM</h1>
+                <h1>BRAD PENG</h1>
                 <h2>Software Developer &middot; Quality Assurance &middot; Game Developer</h2>
                 <div className="socials">
                     <a href="https://github.com/michlam" target="_blank">
